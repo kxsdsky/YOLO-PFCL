@@ -1,0 +1,7 @@
+path: E:/Downloads/YOLO-PFCL/dataset
+train: ../MOCS/images/train
+val: ../MOCS/images/val
+test: ../MOCS/images/test
+
+nc: 13
+names: ['Crane', 'Worker', 'Excavator', 'Hanging head', 'Static crane', 'Pump truck', 'Other vehicle', 'Concrete mixer', 'Truck', 'Loader', 'Pile driving', 'Bulldozer', 'Roller']

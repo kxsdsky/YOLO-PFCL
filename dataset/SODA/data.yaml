@@ -1,0 +1,7 @@
+path: E:/Downloads/YOLO-PFCL/dataset
+train: ../SODA/images/train
+val: ../SODA/images/val
+test: ../SODA/images/test
+
+nc: 15
+names: ['hook', 'person', 'helmet', 'vest', 'fence', 'board', 'slogan', 'rebar', 'handcart', 'ebox', 'hopper', 'wood', 'scaffold', 'brick', 'cutter']

@@ -1,0 +1,7 @@
+path: E:/Downloads/YOLO-PFCL/dataset
+train: ../ACID/images/train
+val: ../ACID/images/val
+test: ../ACID/images/test
+
+nc: 10
+names: ['dozer', 'backhoe_loader', 'wheel_loader', 'excavator', 'dump_truck', 'grader', 'compactor', 'mobile_crane', 'cement_truck', 'tower_crane']

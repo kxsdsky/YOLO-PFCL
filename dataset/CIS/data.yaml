@@ -1,0 +1,7 @@
+path: E:/Downloads/YOLO-PFCL/dataset
+train: ../CIS/images/train
+val: ../CIS/images/val
+test: ../CIS/images/test
+
+nc: 10
+names: ['people-helmet', 'roller', 'people-no-helmet', 'dump-truck', 'excavator', 'PC-truck', 'dozer', 'PC', 'mixer', 'wheel-loader']
